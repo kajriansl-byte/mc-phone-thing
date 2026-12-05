@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "minephone",
+  "version": "${version}",
+  "name": "MinePhone",
+  "description": "A smartphone inside Minecraft. Press P.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.minephone.MinePhoneClient"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
